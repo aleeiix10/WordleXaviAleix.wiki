@@ -1,4 +1,5 @@
 El joc tracta d'endevinar la paraula oculta en els menys intents possibles, cada filera es un intent, llavors el nostre sistema de puntuació treballarà així:
+<br>
 <ul>
 <li> Filera 1: 150 Punts</ol>
 <li> Filera 2: 100 Punts</ol>
