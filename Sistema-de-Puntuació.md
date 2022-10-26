@@ -9,4 +9,4 @@ El joc tracta d'endevinar la paraula oculta en els menys intents possibles, cada
 <li> Filera 6: 10 Punts</ol>
 </ul>
 <br>
-Aquesta es la puntuació que pots obtenir al final de la partida depèn en quin nombre d'intents ho solucioneu.
+Aquesta es la puntuació que pots obtenir al final de la partida depèn en quina filera ho solucioneu.
